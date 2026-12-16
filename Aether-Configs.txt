@@ -1,0 +1,11 @@
+aether://?protocol=wg&scan=balanced&ip=both#WireGuard
+
+aether://?protocol=wg&scan=balanced&ip=both&psiphon=chain&psiphon_mode=auto#WireGuard%20Psiphon
+
+aether://?protocol=wg-over-masque&scan=balanced&ip=both&transport=h3#WireGuard%20Masque
+
+aether://?protocol=wg-over-masque&scan=balanced&ip=both&transport=h3&psiphon=chain&psiphon_mode=auto#WireGuard%20Masque%20Psiphon
+
+aether://?protocol=masque&scan=balanced&ip=both&transport=h3#Masque
+
+aether://?protocol=masque&scan=balanced&ip=both&transport=h3&psiphon=chain&psiphon_mode=auto#Masque%20Psiphon
